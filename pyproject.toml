@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devpilot-repo-audit"
+version = "0.1.0"
+description = "Local read-only repository health scanner"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+devpilot = "devpilot:main"
+
+[tool.setuptools]
+py-modules = ["devpilot"]
