@@ -30,6 +30,14 @@ python -m unittest discover -s tests -v
 
 The optional flag exits with status 1 when potential secrets are found.
 
+## HTML reports and exclusions
+
+```sh
+devpilot . --format html --exclude 'tests/*' > /tmp/devpilot-report.html
+```
+
+Open the report in a browser. Repeat `--exclude` for additional relative path globs. Write reports outside the scanned directory.
+
 ## Limitations
 
 This is an early-stage heuristic scanner, not a vulnerability database or a comprehensive security audit. False positives and false negatives are possible. Binary, non-UTF-8 and large files (over 1 MB) are skipped, as are common build directories and symlinks. Git history is not scanned. Dependency manifests are identified, not analyzed for vulnerabilities.
